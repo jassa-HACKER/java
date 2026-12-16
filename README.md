@@ -48,3 +48,8 @@ class Student {
 
 4. How to Create an Object?
 Student s1 = new Student(20);
+
+
+
+<img width="448" height="485" alt="image" src="https://github.com/user-attachments/assets/326ccaa4-f767-459e-9650-a5a9e745beba" />
+
